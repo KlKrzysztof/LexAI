@@ -1,0 +1,14 @@
+# Interfejs webowy
+streamlit>=1.40,<2.0
+
+# Odczyt tekstu z PDF (działa lokalnie, bez API)
+PyMuPDF>=1.24,<2.0
+
+# Lokalny model embeddingowy do wyszukiwania semantycznego
+sentence-transformers>=3.3,<6.0
+
+# Wyszukiwanie tekstowe jako uzupełnienie wyszukiwania semantycznego
+rank-bm25>=0.2.2,<1.0
+
+# Operacje numeryczne
+numpy>=1.26,<3.0
